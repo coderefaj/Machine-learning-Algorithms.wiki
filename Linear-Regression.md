@@ -31,7 +31,7 @@
  </ul>
  
 
-<img src="Regression/images/ml/linear_regression_sample.png?raw=true" alt="Linear Regression" width=75% height=75%>
+<img src="https://raw.githubusercontent.com/coderefaj/Machine-learning-Algorithms/master/Regression/images/ml/linear_regression_sample.png" alt="Linear Regression" width=75% height=75%>
      
      
 
@@ -40,7 +40,7 @@ Also the good algorithm has lower error , so now we have to calculate the error 
 
 **Error is the difference between the predicted value and the actual value ** 
 
-<img src="images/ml/linear_regression_error.png?raw=true" alt="Linear Regression" width=75% height=75%>
+<img src="https://raw.githubusercontent.com/coderefaj/Machine-learning-Algorithms/master/Regression/images/ml/linear_regression_error.png" alt="Linear Regression" width=75% height=75%>
 
 Here the **orange colored dots are the difference between the actual point and the original point  .** 
 
@@ -92,7 +92,7 @@ plt.show()
 ```
 
 
-![png](output_1_0.png)
+![png](https://raw.githubusercontent.com/coderefaj/Machine-learning-Algorithms/master/Regression/images/ml/linear_initial.png)
 
 
 Now we have to calculate the mean values of x and y 
@@ -188,7 +188,7 @@ plt.show()
 ```
 
 
-![png](output_6_0.png)
+![png](https://raw.githubusercontent.com/coderefaj/Machine-learning-Algorithms/master/Regression/images/ml/linear_bestfit.png)
 
 
 In the above graph blue line is the newly predicted value of y and the red dots are the actual value .  From this graph we are about to know that there are minimum outliers .
@@ -327,7 +327,7 @@ plt.show()
 ```
 
 
-![png](output_11_0.png)
+![png](https://raw.githubusercontent.com/coderefaj/Machine-learning-Algorithms/master/Regression/images/ml/linear_brain.png)
 
 
 
