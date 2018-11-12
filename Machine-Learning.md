@@ -5,7 +5,7 @@
  Machine learning is making computers to learn by past data ( results ) and to predict the new input . In otherwords machine learning is the process of teaching the machine by itself without being explicitly programmed . 
 
 
-##Supervised learning : 
+## Supervised learning : 
 
 In Supervised Learning , we are able to oversee both the input data and the output data . With these , algorithm trains the model . This is also called learning from exemplars.
 
